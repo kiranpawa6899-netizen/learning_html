@@ -4,20 +4,51 @@
     <title>Index page</title>
     </head>
     <body>
+
+        <!--Header start-->
+        <header>
+            <nav>
+                <a href="index.html">Home</a> |
+                <a href="about.html">About Us</a> |
+                <a href="services.html">Services</a> |
+                <a href="product.html">Product</a> |
+                <a href="contact.html">Contact us</a> |
+                <a href="https://www.youtube.com/" target="_blank">You tube</a>
+            </nav>
+        </header>
+        <!--Header end-->
+
         <h1>welcome kiran</h1>
+        <main>
+            <section>   
+                <article>
+                    <h2>our product</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum aut beatae doloribus, natus sed dolorem pariatur nostrum iure, quis blanditiis id dolore? Facere est aperiam tempora. In, molestiae? Sequi, quis.</p>
 
-        <h2>welcome kiran</h2>
-
-        <h3>welcome kiran</h3>
-
-        <h4>welcome kiran</h4>
-
-        <h5>welcome kiran</h5>
-
-        <h6>welcome kiran</h6>
-
-        <hr>
-         <h1>About us</h1>
-        <p>I am a passionate Java Full Stack Developer with a strong foundation in building scalable, efficient, and user-friendly applications. Skilled in both front-end and back-end technologies, I specialize in Java, Spring Boot, REST APIs, and modern frameworks like React and Angular. My expertise extends to database management with SQL/MySQL and hands-on experience in deploying applications on cloud platforms. I enjoy solving complex problems, writing clean and maintainable code, and continuously learning new tools to stay ahead in the ever-evolving tech landscape. With a focus on delivering practical solutions, I thrive in collaborative environments and aim to contribute to impactful projects that make a difference.</p>
-    </body>
+                    <picture>
+                        <img src="image/my image.JPG" alt="my photo" />
+                    </picture>
+                    <figure>
+                        <img src="image/my image.JPG" />
+                        <figcaption>my photo</figcaption>
+                    </figure>
+                </article>
+            </section>
+            <!--product section end-->
+            <!--Audio video section start-->
+            <h2>Audio Video</h2>
+            <audio controls autoplay loop muted>
+                <source src="docs/audio.wav" type="audio/mp3"/>
+            </audio>
+            <video controls poster="image/my image.JPG">
+                <source src="docs/video of earth.mp4" type="video/mp4"/>
+            </video>
+            <!--Audio video section end-->
+            <section>
+    
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/MucyfTEc47I?si=i7pZ3_7wgTKQhi5l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                
+            </section>
+        </main>
+    </body>    
 </html>
